@@ -379,7 +379,7 @@ a.carousel-slide-cell {
   }
 }
 
-.gallery-preview-grid a {
+.gallery-preview-grid a:not([hidden]) {
   display: block;
   overflow: hidden;
   border-radius: 2px;
