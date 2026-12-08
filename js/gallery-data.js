@@ -1,11 +1,12 @@
 /* gallery-data.js - shared tattoo gallery image source */
 
-var artistDisplayOrder = ['tempt', 'brian', 'martin', 'danny', 'sheylla'];
+var artistDisplayOrder = ['tempt', 'brian', 'martin', 'danny', 'sheylla', 'ron'];
 
 var artistDisplayNames = {
   brian: 'Brian',
   danny: 'Danny',
   martin: 'Martin',
+  ron: 'Ron',
   sheylla: 'Sheylla',
   tempt: 'Tempt',
 };
@@ -165,6 +166,30 @@ var galleryImages = [
   { src: 'assets/images/Artist-Sheylla/Sheylla_IMG_8073.jpg', alt: 'Black and grey geometric portrait forearm tattoo by Sheylla', artist: 'sheylla', artistName: 'Sheylla', style: 'black-grey', styleTags: ['geometric', 'realism'] },
   { src: 'assets/images/Artist-Sheylla/Sheylla_IMG_8444.jpg', alt: 'Fine-line bow and arrow forearm tattoo by Sheylla', artist: 'sheylla', artistName: 'Sheylla', style: 'fine-line', styleTags: ['geometric'] },
   { src: 'assets/images/Artist-Sheylla/Sheylla_IMG_8917.jpg', alt: 'Fine-line instinct quote collarbone tattoo by Sheylla', artist: 'sheylla', artistName: 'Sheylla', style: 'script', styleTags: ['fine-line'] },
+  { src: 'assets/images/Artist-Ron/Ron_Three_Cherubs.webp', alt: 'Black and grey forearm tattoo of three cherubs by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey', showcase: true, tags: ['show-homepage', 'show-carousel'] },
+  { src: 'assets/images/Artist-Ron/Ron_Sasuke.webp', alt: 'Black and grey Sasuke forearm tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey', showcase: true, tags: ['show-homepage', 'show-carousel'] },
+  { src: 'assets/images/Artist-Ron/Ron_Witch_and_Cat.webp', alt: 'Color witch and cat upper-arm tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'color', tags: ['show-homepage', 'show-carousel'] },
+  { src: 'assets/images/Artist-Ron/Ron_Judy_Garland_Portrait.webp', alt: 'Judy Garland portrait and signature tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey', 'script'], tags: ['show-carousel'] },
+  { src: 'assets/images/Artist-Ron/Ron_Route_66.webp', alt: 'Color Route 66 tattoo with a hot rod and a green monster by Ron', artist: 'ron', artistName: 'Ron', style: 'color' },
+  { src: 'assets/images/Artist-Ron/Ron_Veiled_Portrait.webp', alt: 'Black and grey portrait of a veiled woman on the hand by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Red_Flower.webp', alt: 'Red and black flower forearm tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'color' },
+  { src: 'assets/images/Artist-Ron/Ron_Pennywise.webp', alt: 'Black and grey Pennywise shoulder tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Butterflies.webp', alt: 'Black and grey butterfly tattoos across the hand and wrist by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey' },
+  { src: 'assets/images/Artist-Ron/Ron_Flytrap_Bouquet.webp', alt: 'Color bouquet of Venus flytraps tattooed on the back of the head by Ron', artist: 'ron', artistName: 'Ron', style: 'color' },
+  { src: 'assets/images/Artist-Ron/Ron_Nikola_Tesla_Portrait.webp', alt: 'Nikola Tesla portrait tattoo with colored lightning by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['color'] },
+  { src: 'assets/images/Artist-Ron/Ron_Doberman.webp', alt: 'Black and grey Doberman forearm tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Praying_Woman_and_Rose.webp', alt: 'Black and grey tattoo of a praying woman beneath a rose by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey' },
+  { src: 'assets/images/Artist-Ron/Ron_Skull_and_Heart.webp', alt: 'Skull shaded inside an ornate flaming heart tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey' },
+  { src: 'assets/images/Artist-Ron/Ron_Gramophone.webp', alt: 'Gramophone tattoo with musical notes and a rose by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey' },
+  { src: 'assets/images/Artist-Ron/Ron_Cassette_Tape.webp', alt: 'Cassette tattoo with loose tape forming a heart by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey' },
+  { src: 'assets/images/Artist-Ron/Ron_Lettering_and_Lowrider.webp', alt: 'Black and grey lettering and lowrider tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'script', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Feathered_Headdress_Portrait.webp', alt: 'Black and grey forearm portrait with a feathered headdress by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Calf_Portrait.webp', alt: 'Black and grey portrait of a woman on the calf by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Dog_Hand_Portrait.webp', alt: 'Black and grey dog portrait tattoo on the hand by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Eagle.webp', alt: 'Black and grey eagle tattoo on the thigh by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey', styleTags: ['realism'] },
+  { src: 'assets/images/Artist-Ron/Ron_Dinosaur.webp', alt: 'Shaded tyrannosaur tattoo by Ron', artist: 'ron', artistName: 'Ron', style: 'black-grey' },
+  { src: 'assets/images/Artist-Ron/Ron_Jesus_and_Cross.webp', alt: 'Black and grey Jesus portrait with a cross by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['black-grey'] },
+  { src: 'assets/images/Artist-Ron/Ron_Sphynx_Cat.webp', alt: 'Sphynx cat portrait tattoo with angular accents by Ron', artist: 'ron', artistName: 'Ron', style: 'realism', styleTags: ['geometric'] },
 ];
 
 function hasGalleryTag(img, tag) {
